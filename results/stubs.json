@@ -1,0 +1,9 @@
+{
+ "threshold_ohm": 2e-05,
+ "stubs": 284,
+ "max_stub_current_A": 103.26398055925056,
+ "stubs_above_100A": 1,
+ "buses_removed": 284,
+ "voltage_change_pu": 6.617596090636324e-05,
+ "diff_opendss_full_model_pu": 7.219795471418056e-09
+}

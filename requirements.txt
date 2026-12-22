@@ -1,0 +1,6 @@
+numpy
+scipy
+numba
+networkx
+matplotlib
+opendssdirect.py==0.9.4

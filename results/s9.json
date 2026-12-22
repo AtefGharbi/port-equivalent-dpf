@@ -1,0 +1,50 @@
+{
+ "hour": 71,
+ "last_converged": 1.062,
+ "vpn_min_at_last": 0.535880974506505,
+ "first_failed": 1.064,
+ "steps": [
+  {
+   "scale": 1.0,
+   "converged": true,
+   "iterations": 5,
+   "vpn_min": 0.6519656328413687
+  },
+  {
+   "scale": 1.02,
+   "converged": true,
+   "iterations": 3,
+   "vpn_min": 0.6296421342144191
+  },
+  {
+   "scale": 1.04,
+   "converged": true,
+   "iterations": 3,
+   "vpn_min": 0.6010384197668994
+  },
+  {
+   "scale": 1.06,
+   "converged": true,
+   "iterations": 4,
+   "vpn_min": 0.5500444687154713
+  },
+  {
+   "scale": 1.08,
+   "converged": false,
+   "iterations": -1,
+   "vpn_min": null
+  },
+  {
+   "scale": 1.062,
+   "converged": true,
+   "iterations": 4,
+   "vpn_min": 0.535880974506505
+  },
+  {
+   "scale": 1.064,
+   "converged": false,
+   "iterations": -1,
+   "vpn_min": null
+  }
+ ]
+}

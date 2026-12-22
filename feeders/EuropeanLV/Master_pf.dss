@@ -1,0 +1,15 @@
+! Non-synthetic European LV network (Mendeley Data 685vgp64sm, CC BY 4.0),
+! power-flow model only: monitors, plots and the daily run removed.
+Clear
+Set DefaultBaseFrequency=50
+new circuit.eulv
+edit Vsource.Source bus1=source basekv=22 pu=1.0001 phases=3 ISC3=9000 ISC1=5000
+redirect linecode.txt
+redirect Line_indexed_check.txt
+redirect source2txline_ind.txt
+redirect fuse_indexed.txt
+redirect neutral_ind.txt
+redirect Transformer_ind.txt
+redirect Load_indexed.txt
+Set Voltagebases=[22.0, 0.420]
+calcv
